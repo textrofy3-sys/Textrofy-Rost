@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>TEXTROFY ROAST AI — Get Roasted. Laugh Hard. Share the Burn.</title>
+    <meta
+      name="description"
+      content="Generate sharp, hilarious AI roasts in Hindi, Hinglish, and English. Powered by your own Google Gemini API key with Roast Battles, Share Cards, local-first history, and full PWA support."
+    />
+    <meta
+      name="keywords"
+      content="AI roast generator, Hindi roast generator, Hinglish roast generator, savage roast AI, roast battle, gamer roast, funny roast ideas, Gemini AI comedy"
+    />
+    <meta name="theme-color" content="#0b0b1d" id="meta-theme-color" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TEXTROFY ROAST AI" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://textrofy-roast-ai.pages.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TEXTROFY ROAST AI" />
+    <meta property="og:title" content="TEXTROFY ROAST AI — Get Roasted. Laugh Hard. Share the Burn." />
+    <meta
+      property="og:description"
+      content="AI comedy and roasting studio supporting Hindi, Hinglish, and English. Run Roast Battles, craft PNG share cards, and keep your data private in your browser."
+    />
+    <meta property="og:url" content="https://textrofy-roast-ai.pages.dev/" />
+    <meta property="og:image" content="https://textrofy-roast-ai.pages.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="TEXTROFY ROAST AI 3D robot comedian mascot holding a glowing microphone" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TEXTROFY ROAST AI — Get Roasted. Laugh Hard. Share the Burn." />
+    <meta
+      name="twitter:description"
+      content="Sharp, hilarious AI roasts in Hindi, Hinglish, and English powered by your own Google Gemini API key."
+    />
+    <meta name="twitter:image" content="https://textrofy-roast-ai.pages.dev/og-image.png" />
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Fonts: Space Grotesk (display), Plus Jakarta Sans (UI), Noto Sans Devanagari (Hindi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('textrofy_settings_v1');
+          var theme = 'dark';
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && (parsed.theme === 'light' || parsed.theme === 'dark')) {
+              theme = parsed.theme;
+            } else if (parsed && parsed.theme === 'system') {
+              theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            }
+          }
+          document.documentElement.setAttribute('data-theme', theme);
+          var mc = document.getElementById('meta-theme-color');
+          if (mc) mc.setAttribute('content', theme === 'light' ? '#f4f3ff' : '#0b0b1d');
+          if (parsed && parsed.reducedMotion) {
+            document.documentElement.setAttribute('data-reduced-motion', 'true');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
