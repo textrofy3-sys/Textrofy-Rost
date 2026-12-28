@@ -1,0 +1,3 @@
+# SPA fallback for Cloudflare Pages
+# Static files (SEO pages, assets, sitemap, robots, manifest, sw.js) are served directly before this rule.
+/* /index.html 200

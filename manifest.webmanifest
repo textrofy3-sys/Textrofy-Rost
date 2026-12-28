@@ -1,0 +1,55 @@
+{
+  "name": "TEXTROFY ROAST AI",
+  "short_name": "Roast AI",
+  "description": "Get Roasted. Laugh Hard. Share the Burn. Local-first AI comedy and roasting studio powered by your own Google Gemini API key.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b1d",
+  "theme_color": "#7c3aed",
+  "categories": ["entertainment", "humor", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Roast Studio",
+      "short_name": "Studio",
+      "description": "Jump straight into generating a roast",
+      "url": "/studio",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Roast Battle",
+      "short_name": "Battle",
+      "description": "Pit two people or ideas head-to-head",
+      "url": "/battle",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Roast Gallery",
+      "short_name": "Gallery",
+      "description": "Browse your local saved roasts",
+      "url": "/gallery",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
